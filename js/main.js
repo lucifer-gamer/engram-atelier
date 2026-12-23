@@ -205,7 +205,11 @@ function initWebGLUnboxingStage() {
 
     loadSingleFrame(startIdx, () => {
         needsPaint = true;
-        pumpFrameLoader();
+        if (document.readyState === 'complete') {
+            setTimeout(pumpFrameLoader, 60);
+        } else {
+            window.addEventListener('load', () => setTimeout(pumpFrameLoader, 60), { once: true });
+        }
     });
 
     function findNearestLoaded(targetIdx) {
