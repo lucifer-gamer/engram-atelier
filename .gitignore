@@ -1,0 +1,37 @@
+# Never commit live order submissions, secrets, local LAN QR, or local Python build/debug helpers
+leads_submissions.jsonl
+wifi_qr.png
+.env
+.env.*
+.vercel/
+__pycache__/
+*.py
+debug_*
+test*
+optical_flow_test.jpg
+
+# Exclude unused 3D source textures & legacy draft folders from public production bundle
+assets/sequence/
+assets/video/
+assets/3d/
+assets/layers/
+assets/3d_textures/*
+!assets/3d_textures/seal_v5.png
+
+# Exclude unreferenced early draft images
+assets/images/artilume_*
+assets/images/brand_card_*
+assets/images/complete_product_flatlay_*
+assets/images/dlf_complete_flatlay_*
+assets/images/dlf_envelope_front_*
+assets/images/dlf_letter_*
+assets/images/dlf_liner_*
+assets/images/dlf_side_angle_*
+assets/images/envelope_liner_reveal_*
+assets/images/envelope_revealed.jpg
+assets/images/letter_macro.jpg
+assets/images/media_*
+assets/images/merc_elegant_essentials.jpg
+assets/images/plotter_*
+assets/images/tied_letter_*
+assets/images/unboxing_sequence_*

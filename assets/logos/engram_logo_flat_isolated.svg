@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Montserrat:wght@500;600&amp;display=swap');
+      .brand-title {
+        font-family: 'Cinzel', 'Times New Roman', serif;
+        font-size: 88px;
+        font-weight: 700;
+        fill: #1A1A1A;
+        letter-spacing: 0.28em;
+        text-anchor: middle;
+      }
+      .brand-sub {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 26px;
+        font-weight: 600;
+        fill: #4A4A4A;
+        letter-spacing: 0.24em;
+        text-anchor: middle;
+      }
+    </style>
+  </defs>
+
+  <!-- Straightened Orthogonal Monogram Emblem -->
+  <!-- Scale 1.8x: width = 405, height = 297. Centered at x=600: translate x = 600 - 202.5 = 397.5 -->
+  <g id="engram-emblem" transform="translate(397.5, 60) scale(1.8)" fill="#1A1A1A">
+    <path d="M 0 71 L 0 75 L 56 76 L 55 82 L 0 82 L 0 86 L 28 85 L 35 86 L 49 86 L 54 85 L 56 87 L 55 92 L 55 162 L 56 165 L 59 165 L 60 85 L 66 86 L 66 124 L 68 132 L 71 138 L 76 143 L 82 146 L 86 147 L 95 147 L 104 145 L 113 142 L 120 139 L 139 129 L 146 126 L 149 126 L 152 124 L 157 125 L 155 129 L 147 140 L 144 145 L 145 150 L 147 150 L 165 132 L 168 134 L 167 137 L 167 144 L 169 146 L 175 146 L 181 143 L 185 140 L 204 123 L 216 115 L 225 110 L 223 110 L 220 111 L 212 115 L 196 126 L 182 138 L 174 143 L 171 142 L 171 139 L 173 135 L 173 128 L 169 127 L 166 128 L 163 130 L 157 132 L 159 130 L 161 126 L 161 124 L 160 122 L 151 121 L 135 127 L 122 134 L 105 141 L 97 143 L 86 143 L 80 141 L 73 134 L 70 125 L 71 85 L 125 85 L 125 81 L 110 81 L 108 82 L 99 82 L 93 81 L 70 81 L 71 75 L 76 75 L 78 74 L 87 74 L 93 75 L 107 75 L 125 74 L 125 71 L 70 70 L 71 25 L 128 25 L 140 27 L 154 32 L 164 39 L 175 50 L 178 54 L 179 57 L 181 55 L 176 46 L 164 34 L 158 30 L 156 30 L 154 28 L 147 25 L 134 22 L 116 21 L 81 21 L 72 22 L 70 20 L 70 0 L 66 0 L 67 4 L 66 13 L 66 23 L 67 29 L 67 52 L 65 71 L 59 70 L 60 29 L 60 3 L 59 0 L 56 0 L 55 71 L 34 72 L 25 72 L 23 71 L 19 72 L 8 72 Z M 60 75 L 66 76 L 65 82 L 61 82 L 59 80 Z" />
+  </g>
+
+  <!-- Clean Typography -->
+  <text x="600" y="480" class="brand-title">ENGRAM</text>
+  <text x="600" y="560" class="brand-sub">PRECISION AGENCY • TACTILE DIRECT MAIL</text>
+</svg>

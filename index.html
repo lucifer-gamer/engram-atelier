@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENGRAM — Handwritten Fountain-Ink Correspondence &amp; Bespoke Dispatches</title>
+    <meta name="description" content="Heirloom letters written with a physical pen in liquid fountain ink on hand-torn cotton rag, sealed with freshly molten wax. Order a ₹499 specimen or 25–500+ dispatch.">
+    <meta name="theme-color" content="#181412">
+
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png?v=25">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=25">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ENGRAM ATELIER">
+    <meta property="og:title" content="ENGRAM — Handwritten Fountain-Ink Correspondence">
+    <meta property="og:description" content="Written individually with a physical pen in liquid ink on hand-torn cotton rag, and sealed with freshly molten wax. Pay after watching your WhatsApp video proof.">
+    <meta property="og:image" content="assets/images/engram_og_share.jpg?v=25">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ENGRAM — Handwritten Fountain-Ink Correspondence">
+    <meta name="twitter:description" content="Written individually with a physical pen in liquid ink on hand-torn cotton rag, sealed in molten wax.">
+    <meta name="twitter:image" content="assets/images/engram_og_share.jpg?v=25">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="preload" as="image" href="assets/logos/engram_header_horizontal_gold.png?v=14">
+    <link rel="preload" as="image" href="assets/frames_v3/frame_000.jpg?v=17">
+    <link rel="stylesheet" href="css/styles.css?v=25">
+</head>
+<body>
+
+    <div class="fixed-paper-background" aria-hidden="true"></div>
+
+    <div class="custom-cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+    <div class="custom-cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+    <div class="scroll-gold-thread" id="scroll-gold-thread" aria-hidden="true"></div>
+
+    <!-- Adaptive Navigation Header -->
+    <header class="site-header on-dark-stage" id="site-header">
+        <div class="header-inner">
+            <a href="#unboxing-scroll-track" class="brand-logo" aria-label="Engram Home">
+                <img src="assets/logos/engram_header_horizontal_gold.png?v=14" alt="ENGRAM" class="logo-img logo-on-dark">
+                <img src="assets/logos/engram_header_horizontal_dark.png?v=14" alt="ENGRAM" class="logo-img logo-on-light">
+            </a>
+
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <a href="#editions" class="nav-link">Editions</a>
+                <a href="#simulator" class="nav-link">Personalize</a>
+                <a href="#anatomy" class="nav-link">Wet-Ink Proof</a>
+                <a href="#craft" class="nav-link">The Instrument</a>
+                <a href="#fulfillment" class="nav-link">Delivery &amp; FAQ</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#inquire" class="btn-commission-nav" id="nav-order-bag-btn">
+                    <span id="nav-bag-label">Order Dispatch · ₹4,999</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open Navigation" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+        <nav class="mobile-drawer-nav">
+            <a href="#editions" class="mobile-link">Shop Editions</a>
+            <a href="#simulator" class="mobile-link">Personalize Live</a>
+            <a href="#anatomy" class="mobile-link">Wet-Ink vs. Print Proof</a>
+            <a href="#craft" class="mobile-link">The Instrument</a>
+            <a href="#fulfillment" class="mobile-link">Delivery &amp; FAQ</a>
+            <a href="#inquire" class="mobile-link highlight">Complete Order →</a>
+        </nav>
+    </div>
+
+    <main>
+
+        <!-- ==========================================================================
+             SECTION 1: RAYTRACED 3D CINEMA HERO STAGE (CONCEPT 2 PEDESTAL + CONCEPT 4 MASTHEAD)
+             ========================================================================== -->
+        <section class="hero-scroll-track" id="unboxing-scroll-track" aria-label="Interactive Raytraced Correspondence Unsealing">
+            <div class="hero-sticky-viewport" id="unboxing-stage">
+
+                <!-- Full-Bleed GPU-Raytraced Cycles OptiX Sequence Canvas -->
+                <div class="hero-cinema-canvas-wrap" id="hero-cinema-canvas-wrap" aria-hidden="true">
+                    <canvas id="hero-cinema-canvas" width="1920" height="960"></canvas>
+                    <div class="hero-cinema-vignette"></div>
+                </div>
+
+                <!-- Right-Edge Vertical Gold Scroll Thread with Roman Numerals I · II · III · IV -->
+                <aside class="hero-roman-rail" id="stage-chapter-rail" aria-label="Unsealing Chapters">
+                    <div class="hero-rail-line">
+                        <div class="hero-rail-dot" id="hero-rail-dot"></div>
+                    </div>
+                    <div class="hero-rail-nums">
+                        <button type="button" class="hero-rail-btn active" data-target-progress="0.00" aria-label="Sealed Parcel">I</button>
+                        <button type="button" class="hero-rail-btn" data-target-progress="0.28" aria-label="Unsealing">II</button>
+                        <button type="button" class="hero-rail-btn" data-target-progress="0.60" aria-label="Cotton Rag Letter">III</button>
+                        <button type="button" class="hero-rail-btn" data-target-progress="0.96" aria-label="Handwritten Ink">IV</button>
+                    </div>
+                </aside>
+
+                <!-- Architectural Lower-Left Pedestal Copy & Bottom Ledger -->
+                <div class="hero-narrative-layer">
+
+                    <div class="hero-act-copy is-active" id="caption-stage-1">
+                        <h1 class="hero-pedestal-title">The Unhurried Dispatch.</h1>
+                        <p class="hero-pedestal-sub">
+                            Written with a physical pen in liquid ink on hand-torn cotton rag, and sealed with freshly molten wax. Pay only after watching your video proof.
+                        </p>
+                        <div class="hero-pedestal-actions">
+                            <a href="#editions" class="btn-hero-specimen" id="btn-hero-sample">Order ₹499 Specimen</a>
+                            <button type="button" class="btn-hero-unwrap" id="btn-hero-unwrap">Scroll to Unseal</button>
+                        </div>
+                    </div>
+
+                    <div class="hero-act-copy" id="caption-stage-2">
+                        <h2 class="hero-act-heading">Hand-bound.<br>Sealed in molten wax.</h2>
+                        <p class="hero-act-body">
+                            Woven ribbon and cord slip from the spine before a freshly poured wax seal parts cleanly along the envelope flap.
+                        </p>
+                    </div>
+
+                    <div class="hero-act-copy" id="caption-stage-3">
+                        <h2 class="hero-act-heading">Textured cotton rag,<br>made to be kept.</h2>
+                        <p class="hero-act-body">
+                            Thick, deckle-edged cotton paper rises from a warm lined envelope—crafted to stay on a desk, never skimmed and thrown away.
+                        </p>
+                    </div>
+
+                    <div class="hero-act-copy" id="caption-stage-4">
+                        <h2 class="hero-act-heading">Written individually<br>in real ink.</h2>
+                        <p class="hero-act-body">
+                            Never printed from a computer font—every letter is physically penned in liquid ink so each stroke carries natural warmth. Try a ₹499 sample first (100% deducted on 25+ letters), or place your order below.
+                        </p>
+                        <div class="hero-pedestal-actions">
+                            <a href="#editions" class="btn-hero-specimen">Choose Edition — From ₹499</a>
+                            <a href="#simulator" class="btn-hero-unwrap">Compose Your Letter</a>
+                        </div>
+                    </div>
+
+                    <!-- Center-Bottom Hairline Scroll Stem -->
+                    <button type="button" class="hero-bottom-stem" id="scroll-cue" aria-label="Scroll to unseal">
+                        <span class="stem-line"><span class="stem-dot"></span></span>
+                        <span class="stem-label">SCROLL TO UNSEAL</span>
+                    </button>
+
+                    <!-- Bottom-Right Provenance & Editions Link -->
+                    <div class="hero-bottom-ledger" id="hero-bottom-ledger">
+                        <span class="hero-ledger-spec">PHYSICAL PEN · COTTON RAG · FRESHLY MOLTEN WAX</span>
+                        <a href="#editions" class="hero-ledger-link">Explore Editions →</a>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             SECTION 2: DUAL-INTENT STOREFRONT (FOR BRANDS & PRINCIPALS vs PERSONAL GIFTING)
+             ========================================================================== -->
+        <section class="section-editions" id="editions">
+            <div class="container">
+                <div class="editions-header-bar">
+                    <div>
+                        <h2 class="editorial-title">Choose Your Edition</h2>
+                        <p class="editions-lead" id="editions-mode-desc">
+                            High-retention physical outreach for luxury real estate, automotive handovers, wealth desks, and founder notes—backed by video proof before dispatch.
+                        </p>
+                    </div>
+
+                    <!-- Dual-Intent Buyer Mode Toggle -->
+                    <div class="intent-mode-switch" role="tablist" aria-label="Buyer Category">
+                        <button type="button" class="intent-tab active" role="tab" aria-selected="true" data-intent="brands">
+                            For Brands &amp; Principals
+                        </button>
+                        <button type="button" class="intent-tab" role="tab" aria-selected="false" data-intent="personal">
+                            Personal &amp; Gifting
+                        </button>
+                    </div>
+                </div>
+
+                <!-- BRANDS & PRINCIPALS GRID (Default) -->
+                <div class="editions-product-grid" id="editions-grid-brands">
+
+                    <article class="edition-product-card doppelrand-card"
+                        data-edition-id="sample"
+                        data-intent-group="brands">
+                        <div class="edition-top-meta">
+                            <span class="edition-tier-code">1 SPECIMEN</span>
+                            <span class="edition-tag">100% CREDITED ON 25+</span>
+                        </div>
+                        <h3 class="edition-title">Evaluation Specimen</h3>
+                        <div class="edition-price-row">
+                            <span class="ed-currency">₹</span>
+                            <span class="ed-price">499</span>
+                            <span class="ed-unit">/ complete sample</span>
+                        </div>
+                        <p class="edition-sub">Hold our cotton rag, wet ink &amp; wax on your desk in 48 hrs</p>
+                        <ul class="edition-specs">
+                            <li>Written on an A5 cotton sheet with your own message &amp; name</li>
+                            <li>Paired with a wax-sealed C5 envelope for physical evaluation</li>
+                            <li>Full ₹499 deducted automatically when you order 25+ letters</li>
+                        </ul>
+                        <div class="edition-card-actions">
+                            <button type="button" class="btn-edition-order" data-action="checkout">Order ₹499 Specimen</button>
+                            <button type="button" class="btn-edition-customize" data-action="customize">Write Sample Text</button>
+                        </div>
+                    </article>
+
+                    <article class="edition-product-card edition-featured doppelrand-card selected"
+                        data-edition-id="pilot25"
+                        data-intent-group="brands">
+                        <div class="edition-featured-banner">MOST CHOSEN · ZERO SETUP FEE</div>
+                        <div class="edition-top-meta">
+                            <span class="edition-tier-code">25 DISPATCHES</span>
+                            <span class="edition-tag">₹200 / LETTER</span>
+                        </div>
+                        <h3 class="edition-title">The Founding 25</h3>
+                        <div class="edition-price-row">
+                            <span class="ed-currency">₹</span>
+                            <span class="ed-price">4,999</span>
+                            <span class="ed-unit">/ 25 letters</span>
+                        </div>
+                        <p class="edition-sub">All-inclusive principal pilot · Individual names &amp; addresses</p>
+                        <ul class="edition-specs">
+                            <li>25 uniquely written A5 cotton-rag letters in wax-sealed C5 envelopes</li>
+                            <li>Optional custom initials monogram or brand crest at letterhead top</li>
+                            <li>WhatsApp video proof of Letter #1 before full batch is written</li>
+                        </ul>
+                        <div class="edition-card-actions">
+                            <button type="button" class="btn-edition-order btn-gold-solid" data-action="checkout">Order Founding 25 · ₹4,999</button>
+                            <button type="button" class="btn-edition-customize" data-action="customize">Personalize Text</button>
+                        </div>
+                    </article>
+
+                    <article class="edition-product-card doppelrand-card"
+                        data-edition-id="folio1"
+                        data-intent-group="brands">
+                        <div class="edition-top-meta">
+                            <span class="edition-tier-code">50 – 1,000+ RUN</span>
+                            <span class="edition-tag">LAUNCHES &amp; INVITES</span>
+                        </div>
+                        <h3 class="edition-title">Classic Laid Folio</h3>
+                        <div class="edition-price-row">
+                            <span class="ed-currency">₹</span>
+                            <span class="ed-price">149</span>
+                            <span class="ed-unit">/ letter (min 50)</span>
+                        </div>
+                        <p class="edition-sub">100 letters = ₹14,900 · Built for invitations &amp; handovers</p>
+                        <ul class="edition-specs">
+                            <li>Classic laid cream stationery &amp; fountain-addressed C5 envelope</li>
+                            <li>Variable recipient names, custom fields &amp; drawn brand emblem</li>
+                            <li>Custom CNC-milled solid brass wax die complimentary at 250+</li>
+                        </ul>
+                        <div class="edition-card-actions">
+                            <button type="button" class="btn-edition-order" data-action="checkout">Configure 100 Run · ₹14,900</button>
+                            <button type="button" class="btn-edition-customize" data-action="customize">Personalize Text</button>
+                        </div>
+                    </article>
+
+                    <article class="edition-product-card doppelrand-card"
+                        data-edition-id="campaign"
+                        data-intent-group="brands">
+                        <div class="edition-top-meta">
+                            <span class="edition-tier-code">50 – 500+ RUN</span>
+                            <span class="edition-tag">SIGNATURE CAPTURE</span>
+                        </div>
+                        <h3 class="edition-title">Cotton Rag Autograph</h3>
+                        <div class="edition-price-row">
+                            <span class="ed-currency">₹</span>
+                            <span class="ed-price">249</span>
+                            <span class="ed-unit">/ letter (min 50)</span>
+                        </div>
+                        <p class="edition-sub">50 letters = ₹12,450 · Our highest-tier UHNW suite</p>
+                        <ul class="edition-specs">
+                            <li>Hand-torn deckle-edge cotton rag &amp; rigid 25mm gift mailer</li>
+                            <li>Vector capture of your founder’s real signature &amp; flourish</li>
+                            <li>Pressed dried botanicals set in molten archival sealing wax</li>
+                        </ul>
+                        <div class="edition-card-actions">
+                            <button type="button" class="btn-edition-order" data-action="checkout">Configure 50 Run · ₹12,450</button>
+                            <button type="button" class="btn-edition-customize" data-action="customize">Personalize Text</button>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- PERSONAL & MILESTONE GIFTING GRID -->
+                <div class="editions-product-grid" id="editions-grid-personal" hidden>
+
+                    <article class="edition-product-card doppelrand-card"
+                        data-edition-id="single"
+                        data-intent-group="personal">
+                        <div class="edition-top-meta">
+                            <span class="edition-tier-code">1 HEIRLOOM LETTER</span>
+                            <span class="edition-tag">48-HR DISPATCH</span>
+                        </div>
+                        <h3 class="edition-title">The Collector Single</h3>
+                        <div class="edition-price-row">
+                            <span class="ed-currency">₹</span>
+                            <span class="ed-price">499</span>
+                            <span class="ed-unit">/ complete gift</span>
+                        </div>
+                        <p class="edition-sub">For an anniversary, milestone, apology, or irreplaceable note</p>
+                        <ul class="edition-specs">
+                            <li>Dusty-blue gilded scallop envelope with hand-tied ribbon &amp; tassel</li>
+                            <li>Hand-torn cotton-rag letter written in liquid fountain ink</li>
+                            <li>Freshly poured botanical wax seal inside a rigid keepsake box</li>
+                        </ul>
+                        <div class="edition-card-actions">
+                            <button type="button" class="btn-edition-order" data-action="checkout">Order Single Gift · ₹499</button>
+                            <button type="button" class="btn-edition-customize" data-action="customize">Write Your Letter</button>
+                        </div>
+                    </article>
+
+                    <article class="edition-product-card edition-featured doppelrand-card"
+                        data-edition-id="trio3"
+                        data-intent-group="personal">
+                        <div class="edition-featured-banner">POPULAR GIFT · PARENTS &amp; VOWS</div>
+                        <div class="edition-top-meta">
+                            <span class="edition-tier-code">3 HEIRLOOM LETTERS</span>
+                            <span class="edition-tag">₹433 / LETTER</span>
+                        </div>
+                        <h3 class="edition-title">The Milestone Trio</h3>
+                        <div class="edition-price-row">
+                            <span class="ed-currency">₹</span>
+                            <span class="ed-price">1,299</span>
+                            <span class="ed-unit">/ 3 dispatches</span>
+                        </div>
+                        <p class="edition-sub">Three distinct personal letters · Shipped to you or 3 addresses</p>
+                        <ul class="edition-specs">
+                            <li>Three Collector dusty-blue lace &amp; silk-tassel envelopes</li>
+                            <li>Write a different personal message for each of the 3 recipients</li>
+                            <li>Video proof of your letters being written before wax sealing</li>
+                        </ul>
+                        <div class="edition-card-actions">
+                            <button type="button" class="btn-edition-order btn-gold-solid" data-action="checkout">Order Trio · ₹1,299</button>
+                            <button type="button" class="btn-edition-customize" data-action="customize">Write Your Letter</button>
+                        </div>
+                    </article>
+
+                    <article class="edition-product-card doppelrand-card"
+                        data-edition-id="box10"
+                        data-intent-group="personal">
+                        <div class="edition-top-meta">
+                            <span class="edition-tier-code">10 DISPATCHES</span>
+                            <span class="edition-tag">₹299 / LETTER</span>
+                        </div>
+                        <h3 class="edition-title">The Intimate Box of 10</h3>
+                        <div class="edition-price-row">
+                            <span class="ed-currency">₹</span>
+                            <span class="ed-price">2,990</span>
+                            <span class="ed-unit">/ 10 letters</span>
+                        </div>
+                        <p class="edition-sub">Private dinner hosts, groomsmen/bridesmaids &amp; family elders</p>
+                        <ul class="edition-specs">
+                            <li>Ten deckle-edge cotton-rag letters &amp; fountain-addressed C5s</li>
+                            <li>Each guest addressed by name in Walnut, Prussian, or Oxblood ink</li>
+                            <li>Hand-stamped in Antique Brass, Pewter, Navy, or Bordeaux wax</li>
+                        </ul>
+                        <div class="edition-card-actions">
+                            <button type="button" class="btn-edition-order" data-action="checkout">Order Box of 10 · ₹2,990</button>
+                            <button type="button" class="btn-edition-customize" data-action="customize">Personalize Text</button>
+                        </div>
+                    </article>
+
+                    <article class="edition-product-card doppelrand-card"
+                        data-edition-id="celebration"
+                        data-intent-group="personal">
+                        <div class="edition-top-meta">
+                            <span class="edition-tier-code">20 – 200+ GUESTS</span>
+                            <span class="edition-tag">BESPOKE MONOGRAM</span>
+                        </div>
+                        <h3 class="edition-title">Celebration Suite</h3>
+                        <div class="edition-price-row">
+                            <span class="ed-currency">₹</span>
+                            <span class="ed-price">229</span>
+                            <span class="ed-unit">/ letter (min 20)</span>
+                        </div>
+                        <p class="edition-sub">30 letters = ₹6,870 · Intimate weddings &amp; milestone gatherings</p>
+                        <ul class="edition-specs">
+                            <li>Cold-press cotton rag with custom couple/family monogram</li>
+                            <li>Pressed dried baby’s breath flowers set into every wax impression</li>
+                            <li>Delivered boxed to your planner or couriered directly to guests</li>
+                        </ul>
+                        <div class="edition-card-actions">
+                            <button type="button" class="btn-edition-order" data-action="checkout">Configure 30 Guests · ₹6,870</button>
+                            <button type="button" class="btn-edition-customize" data-action="customize">Personalize Text</button>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- Risk-Reversal Guarantee Bar -->
+                <div class="guarantee-pledge-bar">
+                    <div class="pledge-item">
+                        <strong>Pay After Video Proof</strong>
+                        <span>Watch a 15-sec WhatsApp clip of our nib writing your letter before paying.</span>
+                    </div>
+                    <div class="pledge-item">
+                        <strong>Transit-Proof Flexible Wax</strong>
+                        <span>Pine-resin beeswax formula inside rigid 25mm mailers—never cracks in courier.</span>
+                    </div>
+                    <div class="pledge-item">
+                        <strong>₹499 Sample Rebate</strong>
+                        <span>100% of your Evaluation Specimen is credited toward any 25+ commission.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             SECTION 3: HORIZONTAL A5 LETTER & C5 ENVELOPE ATELIER PREVIEW (#simulator)
+             ========================================================================== -->
+        <section class="section-simulator" id="simulator">
+            <div class="container">
+
+                <!-- Top Header + 9 Curated Real-World Occasions -->
+                <div class="atelier-preview-header">
+                    <div class="atelier-preview-intro">
+                        <h2 class="editorial-title">See Your Words in Real Ink</h2>
+                        <p class="atelier-preview-sub">
+                            Explore curated atelier combinations and subtle natural variations on an unfolded horizontal A5 cotton sheet (210 × 148 mm) paired with its gilded C5 envelope.
+                        </p>
+                    </div>
+
+                    <div class="occasion-pill-bar" id="presets-unified" role="group" aria-label="Sample letter occasions">
+                        <button type="button" class="preset-chip active"
+                            data-salutation="Dear Vikram,"
+                            data-body="Thank you for welcoming me into your home on Thursday evening. Conversations of that honesty deserve real ink and cotton rag rather than a fleeting screen."
+                            data-signoff="Warmly,"
+                            data-sig="Devam Burhan"
+                            data-writer="Eve"
+                            data-rhythm="natural"
+                            data-edge="deckle"
+                            data-motif="none"
+                            data-stock="ivory"
+                            data-ink="#2A1B13"
+                            data-wax="gold">Client Thank-You</button>
+                        <button type="button" class="preset-chip"
+                            data-salutation="Dear Arjun,"
+                            data-body="Grateful to walk alongside you on this journey. Building something enduring takes rare patience, and your trust from day one means everything to our team."
+                            data-signoff="With gratitude,"
+                            data-sig="Devam Burhan"
+                            data-writer="Arthur"
+                            data-rhythm="composed"
+                            data-edge="cut"
+                            data-motif="initials"
+                            data-stock="parchment"
+                            data-ink="#152D48"
+                            data-wax="gold">Founder’s Note</button>
+                        <button type="button" class="preset-chip"
+                            data-salutation="Dear Arundhati,"
+                            data-body="Ahead of Friday evening’s private preview at eight o’clock, we wanted to place your personal invitation directly into your hands."
+                            data-signoff="Sincerely,"
+                            data-sig="Kabir Bedi"
+                            data-writer="Adam"
+                            data-rhythm="composed"
+                            data-edge="cut"
+                            data-motif="initials"
+                            data-stock="french-blue"
+                            data-ink="#18181A"
+                            data-wax="obsidian">VIP Preview</button>
+                        <button type="button" class="preset-chip"
+                            data-salutation="Dear Malhotra Family,"
+                            data-body="As lamps are lit across our homes this Diwali, we wish you a year ahead filled with quiet joy, good health, and luminous new beginnings."
+                            data-signoff="With warm wishes,"
+                            data-sig="Rohan &amp; Meera"
+                            data-writer="Clara"
+                            data-rhythm="expressive"
+                            data-edge="deckle"
+                            data-motif="botanical"
+                            data-stock="parchment"
+                            data-ink="#633D14"
+                            data-wax="crimson">Festive / Diwali</button>
+                        <button type="button" class="preset-chip"
+                            data-salutation="Dear Siddharth &amp; Ananya,"
+                            data-body="We would be overjoyed to have you beside us in Udaipur this November as our families gather under one roof to celebrate our wedding."
+                            data-signoff="With love &amp; joy,"
+                            data-sig="Tara &amp; Kabir"
+                            data-writer="Sophia"
+                            data-rhythm="expressive"
+                            data-edge="deckle"
+                            data-motif="initials"
+                            data-stock="blush"
+                            data-ink="#561719"
+                            data-wax="pearl">Wedding</button>
+                        <button type="button" class="preset-chip"
+                            data-salutation="My Dearest Meera,"
+                            data-body="Three years in, and every quiet morning with you still feels like a rare gift. I wanted these words on paper we can keep when we are eighty."
+                            data-signoff="Always yours,"
+                            data-sig="Rohan"
+                            data-writer="Clara"
+                            data-rhythm="expressive"
+                            data-edge="deckle"
+                            data-motif="none"
+                            data-stock="ivory"
+                            data-ink="#561719"
+                            data-wax="crimson">Anniversary</button>
+                        <button type="button" class="preset-chip"
+                            data-salutation="Dear Maa &amp; Papa,"
+                            data-body="Before this new chapter begins, I wanted to put on paper what I rarely say out loud: everything steady in my life came from watching both of you."
+                            data-signoff="With all my love,"
+                            data-sig="Aarav"
+                            data-writer="Maya"
+                            data-rhythm="natural"
+                            data-edge="deckle"
+                            data-motif="botanical"
+                            data-stock="sage"
+                            data-ink="#1C3629"
+                            data-wax="verdigris">To Parents</button>
+                        <button type="button" class="preset-chip"
+                            data-salutation="Dear Naina,"
+                            data-body="Watching years of quiet discipline turn into this milestone has been inspiring. Nobody earned this chapter more honestly than you."
+                            data-signoff="Proudly,"
+                            data-sig="Vikram"
+                            data-writer="Eve"
+                            data-rhythm="natural"
+                            data-edge="deckle"
+                            data-motif="none"
+                            data-stock="french-blue"
+                            data-ink="#152D48"
+                            data-wax="navy">Congrats</button>
+                        <button type="button" class="preset-chip preset-chip-blank"
+                            data-salutation="Dear "
+                            data-body=""
+                            data-signoff="Warmly,"
+                            data-sig="Your Name"
+                            data-writer="Eve"
+                            data-rhythm="natural"
+                            data-edge="deckle"
+                            data-motif="none"
+                            data-stock="ivory"
+                            data-ink="#2A1B13"
+                            data-wax="gold">Blank Card ✎</button>
+                    </div>
+                </div>
+
+                <!-- Main Desk Canvas: Minimal Notepad (Left) + Studio Walnut Tabletop with Photorealistic Deckle A5 & Scalloped C5 (Right) -->
+                <div class="atelier-desk-grid">
+
+                    <!-- Left: Clean, Distraction-Free Letter Pad -->
+                    <div class="letter-draft-pad">
+                        <div class="draft-pad-top">
+                            <span class="draft-step-tag">YOUR NOTE</span>
+                            <span class="char-fit-note" id="sim-char-note">156 / 240</span>
+                        </div>
+
+                        <div class="draft-field">
+                            <label for="sim-salutation" class="draft-label">Greeting</label>
+                            <input type="text" id="sim-salutation" class="draft-line-input" value="Dear Vikram," maxlength="40" placeholder="Dear Vikram,">
+                        </div>
+
+                        <div class="draft-field draft-field-grow">
+                            <label for="sim-message" class="draft-label">Message</label>
+                            <textarea id="sim-message" class="draft-body-input" rows="4" maxlength="240" placeholder="Write 1–3 sentences on your horizontal A5 card...">Thank you for welcoming me into your home on Thursday evening. Conversations of that honesty deserve real ink and cotton rag rather than a fleeting screen.</textarea>
+                        </div>
+
+                        <div class="draft-signoff-row">
+                            <div class="draft-field">
+                                <label for="sim-signoff" class="draft-label">Closing</label>
+                                <input type="text" id="sim-signoff" class="draft-line-input" value="Warmly," maxlength="26" placeholder="Warmly,">
+                            </div>
+                            <div class="draft-field">
+                                <label for="sim-signature" class="draft-label">Your Name</label>
+                                <input type="text" id="sim-signature" class="draft-line-input" value="Devam Burhan" maxlength="26" placeholder="Devam Burhan">
+                            </div>
+                        </div>
+
+                        <button type="button" class="btn-watch-write" id="btn-replay-scribe">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            <span>Watch Pen Write</span>
+                        </button>
+                    </div>
+
+                    <!-- Right: Studio Oiled Walnut & Belgian Linen Tabletop with Photorealistic Deckle-Edge A5 & Gilded Scalloped C5 -->
+                    <div class="simulator-stage-wrap" id="a5-desk-stage" data-desk-view="letter">
+
+                        <img src="assets/images/fountain_pen_prop.png" alt="" class="desk-pen-prop" aria-hidden="true">
+
+                        <div class="desk-hud-top">
+                            <span class="desk-format-pill" id="desk-format-pill">A5 HORIZONTAL · 210 × 148 MM · HAND-TORN DECKLE</span>
+                            <div class="desk-view-switch" role="tablist" aria-label="Switch between A5 card and C5 envelope">
+                                <button type="button" class="desk-view-tab active" data-view-target="letter" role="tab" aria-selected="true">A5 Card</button>
+                                <button type="button" class="desk-view-tab" data-view-target="envelope" role="tab" aria-selected="false">C5 Envelope</button>
+                            </div>
+                        </div>
+
+                        <div class="a5-horizontal-stage">
+
+                            <!-- Photorealistic Gilded Scalloped C5 Envelope (229 × 162 mm) -->
+                            <div class="c5-envelope-card" id="paired-c5-envelope" aria-label="Paired C5 envelope preview">
+                                <img src="assets/stationery/c5_ivory.png?v=22" alt="" class="c5-photo-plate" id="c5-photo-plate" aria-hidden="true">
+                                <div class="c5-wax-mount">
+                                    <button type="button" class="sheet-wax-seal wax-gold stamped" id="sheet-wax-seal" title="Click to press molten wax seal">
+                                        <img src="assets/3d_textures/seal_v5.png?v=11" alt="Molten Wax Seal" class="wax-seal-img">
+                                    </button>
+                                </div>
+                                <div class="c5-address-zone">
+                                    <canvas id="c5-address-canvas" width="380" height="82" aria-label="Addressed C5 envelope recipient preview"></canvas>
+                                </div>
+                            </div>
+
+                            <!-- Photorealistic Hand-Torn Deckle / Crisp-Cut Horizontal A5 Cotton Sheet (210 × 148 mm) -->
+                            <div class="live-rag-sheet a5-landscape-card" id="live-rag-sheet">
+                                <img src="assets/stationery/a5_ivory.png?v=22" alt="" class="a5-photo-plate" id="a5-photo-plate" aria-hidden="true">
+                                <div class="scribe-canvas-stage" id="scribe-canvas-stage">
+                                    <canvas id="argon-scribe-canvas" width="540" height="381" aria-label="Handwritten horizontal A5 letter preview"></canvas>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="desk-hud-bottom">
+                            <span class="desk-spec-summary" id="cnc-spec-text">Warm Ivory Rag · Fluid Modern · Walnut Sepia Ink · Antique Brass Wax</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Two-Row Luxury Atelier Material & Variation Drawer (Curated House Options + Subtle Variations) -->
+                <div class="atelier-material-drawer">
+
+                    <!-- Row 1: 6 Handwriting Personas (+ Rhythm & Fresh Variation) | 5 Cotton Papers (+ Edge & Crest Variations) -->
+                    <div class="drawer-top-row">
+
+                        <div class="tray-cell">
+                            <div class="tray-cell-head">
+                                <span class="tray-label">1 · HANDWRITING <strong id="active-hand-label">Fluid Modern</strong></span>
+                                <div class="variation-sub-bar" aria-label="Natural handwriting rhythm variation">
+                                    <span class="var-mini-tag">Rhythm:</span>
+                                    <button type="button" class="rhythm-pill" data-rhythm="composed">Composed</button>
+                                    <button type="button" class="rhythm-pill active" data-rhythm="natural">Natural</button>
+                                    <button type="button" class="rhythm-pill" data-rhythm="expressive">Expressive</button>
+                                    <button type="button" class="btn-fresh-take" id="btn-reroll-dna" title="Write a fresh organic human variation">↻ Vary</button>
+                                </div>
+                            </div>
+                            <div class="hand-six-grid" id="writer-dna-grid">
+                                <button type="button" class="script-btn active" data-writer="Eve">Fluid Modern</button>
+                                <button type="button" class="script-btn" data-writer="Arthur">Classic Cursive</button>
+                                <button type="button" class="script-btn" data-writer="Clara">Chancery Italic</button>
+                                <button type="button" class="script-btn" data-writer="Sophia">Airy Script</button>
+                                <button type="button" class="script-btn" data-writer="Maya">Warm Journal</button>
+                                <button type="button" class="script-btn" data-writer="Adam">Clean Print</button>
+                            </div>
+                        </div>
+
+                        <div class="tray-cell">
+                            <div class="tray-cell-head">
+                                <span class="tray-label">2 · COTTON STOCK <strong id="active-paper-label">Warm Ivory</strong></span>
+                                <div class="variation-sub-bar" aria-label="Sheet edge and letterhead detail variations">
+                                    <button type="button" class="edge-pill active" data-edge="deckle" title="Feathery hand-torn cotton deckle edge">Deckle Edge</button>
+                                    <button type="button" class="edge-pill" data-edge="cut" title="Clean bevel-cut card edge">Crisp Cut</button>
+                                    <span class="var-divider" aria-hidden="true">|</span>
+                                    <button type="button" class="motif-pill active" data-motif="none">Plain</button>
+                                    <button type="button" class="motif-pill" data-motif="initials">Initials</button>
+                                    <button type="button" class="motif-pill" data-motif="botanical">Sprig</button>
+                                </div>
+                            </div>
+                            <div class="paper-five-grid">
+                                <button type="button" class="stock-btn active" data-stock="ivory" data-stock-label="Warm Ivory">
+                                    <span class="paper-dot dot-ivory" aria-hidden="true"></span>
+                                    <span>Ivory</span>
+                                </button>
+                                <button type="button" class="stock-btn" data-stock="parchment" data-stock-label="Florentine Cream">
+                                    <span class="paper-dot dot-cream" aria-hidden="true"></span>
+                                    <span>Cream</span>
+                                </button>
+                                <button type="button" class="stock-btn" data-stock="french-blue" data-stock-label="Dusty Blue">
+                                    <span class="paper-dot dot-blue" aria-hidden="true"></span>
+                                    <span>Blue</span>
+                                </button>
+                                <button type="button" class="stock-btn" data-stock="sage" data-stock-label="Sage Celadon">
+                                    <span class="paper-dot dot-sage" aria-hidden="true"></span>
+                                    <span>Sage</span>
+                                </button>
+                                <button type="button" class="stock-btn" data-stock="blush" data-stock-label="Blush Stone">
+                                    <span class="paper-dot dot-blush" aria-hidden="true"></span>
+                                    <span>Blush</span>
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Row 2: 6 Bottled Fountain Inks | 6 Molten Sealing Waxes | Live Order Carry-Over -->
+                    <div class="drawer-bottom-row">
+
+                        <div class="tray-cell tray-cell-swatches">
+                            <span class="tray-label">3 · FOUNTAIN INK · <strong id="active-ink-label">Walnut Sepia</strong></span>
+                            <div class="swatch-row" id="ink-swatches">
+                                <button type="button" class="swatch-btn active" data-ink="#2A1B13" data-name="Walnut Sepia" style="background:#2A1B13;" title="Walnut Sepia" aria-label="Walnut Sepia"></button>
+                                <button type="button" class="swatch-btn" data-ink="#152D48" data-name="Prussian Navy" style="background:#152D48;" title="Prussian Navy" aria-label="Prussian Navy"></button>
+                                <button type="button" class="swatch-btn" data-ink="#561719" data-name="Oxblood Red" style="background:#561719;" title="Oxblood Red" aria-label="Oxblood Red"></button>
+                                <button type="button" class="swatch-btn" data-ink="#18181A" data-name="Iron-Gall Black" style="background:#18181A;" title="Iron-Gall Black" aria-label="Iron-Gall Black"></button>
+                                <button type="button" class="swatch-btn" data-ink="#1C3629" data-name="Forest Moss" style="background:#1C3629;" title="Forest Moss" aria-label="Forest Moss"></button>
+                                <button type="button" class="swatch-btn" data-ink="#633D14" data-name="Amber Ochre" style="background:#633D14;" title="Amber Ochre" aria-label="Amber Ochre"></button>
+                            </div>
+                        </div>
+
+                        <div class="tray-cell tray-cell-swatches">
+                            <span class="tray-label">4 · SEALING WAX · <strong id="active-wax-label">Antique Brass</strong></span>
+                            <div class="swatch-row" id="wax-swatches">
+                                <button type="button" class="wax-swatch-btn active" data-wax="gold" data-label="Antique Brass" style="background: radial-gradient(circle at 35% 35%, #E6C675, #8F6B24);" title="Antique Brass" aria-label="Antique Brass"></button>
+                                <button type="button" class="wax-swatch-btn" data-wax="crimson" data-label="Bordeaux Red" style="background: radial-gradient(circle at 35% 35%, #A63333, #521212);" title="Bordeaux Red" aria-label="Bordeaux Red"></button>
+                                <button type="button" class="wax-swatch-btn" data-wax="navy" data-label="Midnight Navy" style="background: radial-gradient(circle at 35% 35%, #3B5B7E, #16263A);" title="Midnight Navy" aria-label="Midnight Navy"></button>
+                                <button type="button" class="wax-swatch-btn" data-wax="verdigris" data-label="Olive Verdigris" style="background: radial-gradient(circle at 35% 35%, #768D74, #2F402E);" title="Olive Verdigris" aria-label="Olive Verdigris"></button>
+                                <button type="button" class="wax-swatch-btn" data-wax="pearl" data-label="Champagne Pearl" style="background: radial-gradient(circle at 35% 35%, #F6EFE2, #B8A586);" title="Champagne Pearl" aria-label="Champagne Pearl"></button>
+                                <button type="button" class="wax-swatch-btn" data-wax="obsidian" data-label="Obsidian Pewter" style="background: radial-gradient(circle at 35% 35%, #8D9297, #32363A);" title="Obsidian Pewter" aria-label="Obsidian Pewter"></button>
+                            </div>
+                        </div>
+
+                        <div class="tray-cell tray-cell-cta">
+                            <div class="tray-order-meta">
+                                <span class="cb-label" id="composer-edition-label">THE FOUNDING 25 (25)</span>
+                                <span class="cb-price" id="composer-live-total">₹4,999</span>
+                            </div>
+                            <a href="#inquire" class="btn-tray-apply">Apply to Order →</a>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <p class="atelier-preview-footnote">
+                    Digital preview of paper, ink &amp; hand — every order includes a real WhatsApp video proof of Letter #1 written with a physical pen before dispatch.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             SECTION 4: WET-INK PROOF & MATERIALS LOUPE
+             Interactive 8x Microscope Split Slider (Laser Toner vs Physical Fountain Pen & Wet Ink)
+             ========================================================================== -->
+        <section class="section-anatomy" id="anatomy">
+            <div class="container">
+
+                <!-- Forensic Wet-Ink vs Laser-Print Split Comparison Block -->
+                <div class="ink-proof-showcase">
+                    <div class="section-header-split">
+                        <div>
+                            <h2 class="editorial-title">Why Printed “Cursive” Fails—and Real Wet Ink Holds the Room</h2>
+                        </div>
+                        <p class="header-split-desc">
+                            Drag the brass divider across the 8× macro plate. Most “handwritten mail” vendors print static computer fonts with flat toner; every Engram letter is physically drawn with liquid fountain ink that wicks into cold-press cotton fibers and pools wherever the nib slows.
+                        </p>
+                    </div>
+
+                    <div class="ink-compare-stage" id="ink-compare-stage">
+                        <!-- Base Right Layer: Engram Wet Fountain Nib on Cold-Press Cotton Rag -->
+                        <img src="assets/images/proof_wet_fountain_ink.jpg?v=23" alt="8x macro of Engram wet walnut fountain ink pooling in cold-press cotton rag" class="ink-compare-img">
+                        <span class="compare-badge badge-right">PHYSICAL FOUNTAIN PEN · LIQUID WALNUT INK ON COTTON RAG</span>
+
+                        <!-- Clipped Left Layer: Standard Laser/Inkjet Cursive Font on Copier Paper -->
+                        <div class="ink-compare-clip" id="ink-compare-clip">
+                            <img src="assets/images/proof_laser_printed_font.jpg?v=23" alt="8x macro of flat grey laser-printed script font on smooth copier paper" class="ink-compare-img">
+                            <span class="compare-badge badge-left">PRINTED CURSIVE FONT · FLAT TONER ON PULP PAPER</span>
+                        </div>
+
+                        <!-- Draggable Brass Divider -->
+                        <div class="ink-compare-handle" id="ink-compare-handle" style="left: 48%;" aria-hidden="true">
+                            <div class="handle-knob">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/></svg>
+                            </div>
+                        </div>
+
+                        <input type="range" class="ink-compare-range" id="ink-compare-range" min="8" max="92" value="48" aria-label="Compare printed script font on left against Engram wet fountain ink on right">
+                    </div>
+
+                    <div class="forensic-markers-row">
+                        <div class="f-marker">
+                            <strong>Zero Cloned Glyphs</strong>
+                            <span>Compare the repeated ‘e’, ‘o’, and ‘n’ letters across both lines—each forms organically on the right, never cloned from a font file.</span>
+                        </div>
+                        <div class="f-marker">
+                            <strong>Capillary Nib Pooling</strong>
+                            <span>Liquid dye shades from warm washes on fast strokes to darker pools wherever the physical nib slows or turns.</span>
+                        </div>
+                        <div class="f-marker">
+                            <strong>The Damp-Finger Test</strong>
+                            <span>Touch a moistened fingertip to any stroke: water-soluble fountain dye feathers slightly; flat laser toner never moves.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2.5x Optical Specimen Loupe -->
+                <div class="section-header-split anatomy-sub-header">
+                    <div>
+                        <h3 class="editorial-subheading">Materials Under the 2.5× Loupe</h3>
+                    </div>
+                    <p class="header-split-desc">
+                        Hover across the parcel to inspect fiber tooth, gilded wire, and solid brass wax relief.
+                    </p>
+                </div>
+
+                <div class="anatomy-inspector-grid">
+
+                    <div class="anatomy-stage-box doppelrand-card" id="anatomy-stage-box">
+                        <div class="anatomy-img-container" id="anatomy-img-container">
+                            <img src="assets/images/envelope_sealed.jpg" alt="Engram Collector Specimen" class="anatomy-main-img" id="anatomy-main-img">
+
+                            <div class="optical-loupe" id="optical-loupe" aria-hidden="true">
+                                <div class="loupe-crosshair"></div>
+                                <span class="loupe-mag-badge">2.5×</span>
+                            </div>
+
+                            <button type="button" class="anatomy-pin active" style="top: 42%; left: 76%;" data-pin="0" aria-label="Gilded Wire Scallop">
+                                <span class="pin-pulse"></span>
+                                <span class="pin-num">1</span>
+                            </button>
+                            <button type="button" class="anatomy-pin" style="top: 52%; left: 50%;" data-pin="1" aria-label="Brass Floral Wax Seal">
+                                <span class="pin-pulse"></span>
+                                <span class="pin-num">2</span>
+                            </button>
+                            <button type="button" class="anatomy-pin" style="top: 46%; left: 26%;" data-pin="2" aria-label="Hand-Tied Ribbon &amp; Cord">
+                                <span class="pin-pulse"></span>
+                                <span class="pin-num">3</span>
+                            </button>
+                            <button type="button" class="anatomy-pin" style="top: 72%; left: 25%;" data-pin="3" aria-label="Silk Tassel">
+                                <span class="pin-pulse"></span>
+                                <span class="pin-num">4</span>
+                            </button>
+                            <button type="button" class="anatomy-pin" style="top: 58%; left: 66%;" data-pin="4" aria-label="Botanical Relief">
+                                <span class="pin-pulse"></span>
+                                <span class="pin-num">5</span>
+                            </button>
+                        </div>
+
+                        <div class="specimen-view-bar">
+                            <button type="button" class="specimen-thumb-btn active"
+                                data-plate-index="0"
+                                data-img="assets/images/envelope_sealed.jpg">
+                                <img src="assets/images/envelope_sealed.jpg" alt="Collector Envelope">
+                                <span>Collector Obverse</span>
+                            </button>
+                            <button type="button" class="specimen-thumb-btn"
+                                data-plate-index="1"
+                                data-img="assets/images/wax_seal_closeup_1788779788692.jpg"
+                                data-title="The ‘En’ Botanical Brass Seal"
+                                data-tag="WAX IMPRESSION"
+                                data-code="1.8MM RELIEF"
+                                data-desc="Hand-poured flexible pine-resin and beeswax stamped with our deep-milled solid brass ‘En’ house die over hand-torn cotton deckle."
+                                data-prov="Flexible Archival Sealing Wax"
+                                data-finish="Hand-Burnished Antique Brass"
+                                data-sensory="Cool sculpted wax relief">
+                                <img src="assets/images/wax_seal_closeup_1788779788692.jpg" alt="Botanical Brass Seal">
+                                <span>‘En’ Brass Seal</span>
+                            </button>
+                            <button type="button" class="specimen-thumb-btn"
+                                data-plate-index="2"
+                                data-img="assets/images/engram_specimen_real_macro.jpg?v=11"
+                                data-title="Wet Walnut Ink in Cold-Press Rag"
+                                data-tag="FOUNTAIN SCRIPT"
+                                data-code="LIQUID INK"
+                                data-desc="Genuine Plotter Studio fountain script written with a physical pen on hand-torn cotton rag—showing natural letter variation and capillary ink pooling."
+                                data-prov="Acid-Free Cold-Press Cotton Rag"
+                                data-finish="Wet Walnut &amp; Iron-Gall Fountain Ink"
+                                data-sensory="Soft cotton tooth &amp; crisp nib bite">
+                                <img src="assets/images/engram_specimen_real_macro.jpg?v=11" alt="Walnut Ink on Rag">
+                                <span>Fountain Script</span>
+                            </button>
+                            <button type="button" class="specimen-thumb-btn"
+                                data-plate-index="3"
+                                data-img="assets/images/wax_seal_macro.jpg"
+                                data-title="Botanical Medallion &amp; Bluebird"
+                                data-tag="RELIEF MACRO"
+                                data-code="GILDED TRIM"
+                                data-desc="Close inspection of the collector clasp where the botanical wax medallion locks the gilded scallop edge above the painted bluebird."
+                                data-prov="Dusty-Blue Cotton Rag"
+                                data-finish="Gilded Scallop &amp; Gouache Relief"
+                                data-sensory="Tactile embossed floral grain">
+                                <img src="assets/images/wax_seal_macro.jpg" alt="Seal Relief">
+                                <span>Clasp &amp; Bluebird</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="anatomy-dossier-col">
+                        <div class="dossier-active-card doppelrand-card" id="anatomy-detail-card">
+                            <div class="dossier-meta-top">
+                                <span class="dossier-pin-tag" id="dossier-pin-tag">DETAIL 01 / 05</span>
+                                <span class="dossier-spec-code" id="dossier-spec-code">HAND-FINISHED</span>
+                            </div>
+                            <h3 class="dossier-title" id="dossier-title">Gilded Scallop Flap</h3>
+                            <p class="dossier-desc" id="dossier-desc">
+                                Collector editions are cut along a symmetrical baroque scallop curve and finished with a warm gilded border that catches directional desk light as the flap lifts.
+                            </p>
+                            <div class="dossier-specs-table">
+                                <div class="spec-row">
+                                    <span class="spec-k">SUBSTRATE</span>
+                                    <span class="spec-v" id="dossier-prov">Cold-Press Cotton Rag</span>
+                                </div>
+                                <div class="spec-row">
+                                    <span class="spec-k">FINISH</span>
+                                    <span class="spec-v" id="dossier-finish">Gilded Scallop &amp; Damask Lining</span>
+                                </div>
+                                <div class="spec-row">
+                                    <span class="spec-k">TACTILE FEEL</span>
+                                    <span class="spec-v" id="dossier-sensory">Substantial, crisp unsealing</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="anatomy-callout-list" id="anatomy-callout-list">
+                            <button type="button" class="callout-list-item active" data-pin="0">
+                                <span class="c-num">01</span>
+                                <span class="c-name">Gilded Wire Scallop</span>
+                                <span class="c-arrow">→</span>
+                            </button>
+                            <button type="button" class="callout-list-item" data-pin="1">
+                                <span class="c-num">02</span>
+                                <span class="c-name">Milled Brass Wax Seal</span>
+                                <span class="c-arrow">→</span>
+                            </button>
+                            <button type="button" class="callout-list-item" data-pin="2">
+                                <span class="c-num">03</span>
+                                <span class="c-name">Hand-Tied Ribbon &amp; Cord</span>
+                                <span class="c-arrow">→</span>
+                            </button>
+                            <button type="button" class="callout-list-item" data-pin="3">
+                                <span class="c-num">04</span>
+                                <span class="c-name">Mulberry Silk Tassel &amp; Leaf</span>
+                                <span class="c-arrow">→</span>
+                            </button>
+                            <button type="button" class="callout-list-item" data-pin="4">
+                                <span class="c-num">05</span>
+                                <span class="c-name">Gilded Botanical &amp; Bluebird</span>
+                                <span class="c-arrow">→</span>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             SECTION 5: THE INSTRUMENT (NOCTURNAL ESPRESSO-WALNUT HARDWARE SHOWCASE)
+             ========================================================================== -->
+        <section class="section-craft section-nocturne" id="craft">
+            <div class="container">
+                <div class="craft-layout-grid">
+
+                    <div class="craft-copy-col">
+                        <h2 class="editorial-title title-on-dark">
+                            A real fountain nib, guided with <em>horological</em> calm.
+                        </h2>
+                        <p class="editorial-prose prose-on-dark">
+                            To preserve the intimacy of personal handwriting across both single keepsakes and 500-letter campaigns, we engineered our own writing instrument in-house at our Chandigarh atelier: the <strong>Engram Scribe T1</strong>.
+                        </p>
+                        <p class="editorial-prose prose-on-dark">
+                            Cradling a physical fountain pen at a natural 45° calligraphy angle, it writes every letter in liquid ink on cotton rag with organic variations in rhythm, pressure, and wet ink pooling—and folds into a 112mm briefcase baton for private table-side demonstrations in Chandigarh Tricity and Delhi NCR.
+                        </p>
+
+                        <div class="kinematics-spec-grid">
+                            <div class="kin-spec-box nocturne-card">
+                                <span class="kin-num">45° Nib</span>
+                                <span class="kin-label">Split-Collet Fountain Cradle</span>
+                            </div>
+                            <div class="kin-spec-box nocturne-card">
+                                <span class="kin-num">1-of-1</span>
+                                <span class="kin-label">Neural Stroke Variation</span>
+                            </div>
+                            <div class="kin-spec-box nocturne-card">
+                                <span class="kin-num">Signature</span>
+                                <span class="kin-label">Principal Hand Capture</span>
+                            </div>
+                            <div class="kin-spec-box nocturne-card">
+                                <span class="kin-num">112 mm</span>
+                                <span class="kin-label">Folded Briefcase Baton</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="craft-visual-col">
+                        <div class="plotter-showcase-card nocturne-card">
+                            <div class="plotter-img-frame">
+                                <img src="assets/images/scribe_t1_real_deployed.jpg?v=11" alt="Engram Scribe T1 Fountain Pen Writing Instrument" class="plotter-img" id="active-plotter-img">
+                                <div class="plotter-blueprint-hud">
+                                    <span id="plotter-hud-left">ENGRAM SCRIBE T1 · DEPLOYED ON WALNUT</span>
+                                    <span id="plotter-hud-right">45° FOUNTAIN CRADLE</span>
+                                </div>
+                            </div>
+                            <div class="plotter-toggle-bar plotter-toggle-three">
+                                <button type="button" class="plotter-view-btn active"
+                                    data-src="assets/images/scribe_t1_real_deployed.jpg?v=11"
+                                    data-fit="cover"
+                                    data-hud-left="ENGRAM SCRIBE T1 · DEPLOYED ON WALNUT"
+                                    data-hud-right="45° FOUNTAIN CRADLE">
+                                    <span>Deployed Instrument</span>
+                                </button>
+                                <button type="button" class="plotter-view-btn"
+                                    data-src="assets/images/scribe_t1_real_nib_macro.jpg?v=11"
+                                    data-fit="cover"
+                                    data-hud-left="45° SPLIT-COLLET FOUNTAIN CRADLE"
+                                    data-hud-right="PHYSICAL PEN ON COTTON RAG">
+                                    <span>45° Nib Cradle</span>
+                                </button>
+                                <button type="button" class="plotter-view-btn"
+                                    data-src="assets/images/scribe_t1_real_folded.jpg?v=11"
+                                    data-fit="cover"
+                                    data-hud-left="FOLDED BRIEFCASE BATON (112MM)"
+                                    data-hud-right="TABLE-SIDE EXECUTIVE DEMO">
+                                    <span>Folded Baton</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             SECTION 6: SELECTED SPECIMENS GALLERY
+             ========================================================================== -->
+        <section class="section-archive" id="archive">
+            <div class="container">
+                <div class="section-header-split">
+                    <div>
+                        <h2 class="editorial-title">Selected Specimens</h2>
+                    </div>
+                    <p class="header-split-desc">
+                        Correspondence suites prepared for flagship residences, marque handovers, and private milestones. Select any plate to enlarge.
+                    </p>
+                </div>
+
+                <div class="archive-bento-grid">
+                    <article class="archive-card archive-span-tall doppelrand-card" data-lightbox="assets/images/envelope_sealed.jpg" data-title="Collector’s Botanical Blue Suite" data-meta="Dusty-Blue Cotton Rag · Gilded Scallop · Hand-Tied Ribbon &amp; Molten Wax">
+                        <div class="archive-img-wrap">
+                            <img src="assets/images/envelope_sealed.jpg" alt="Collector Dusty Blue Sealed Envelope" loading="lazy">
+                        </div>
+                        <div class="archive-card-caption">
+                            <span class="plate-tag">COLLECTOR EDITION</span>
+                            <h3>The Botanical Blue Parcel</h3>
+                            <p>Dusty-Blue Cotton Rag · Tassel &amp; Wax</p>
+                        </div>
+                    </article>
+
+                    <article class="archive-card archive-span-wide doppelrand-card" data-lightbox="assets/images/dlf_elegant_essentials.jpg?v=25" data-title="New Delhi Private Residence Handover Suite" data-meta="Horizontal A5 Warm Ivory Rag · Fountain-Addressed C5 · Antique Brass Wax">
+                        <div class="archive-img-wrap">
+                            <img src="assets/images/dlf_elegant_essentials.jpg?v=25" alt="New Delhi Private Residence Handover Suite" loading="lazy">
+                        </div>
+                        <div class="archive-card-caption">
+                            <span class="plate-tag">REAL ESTATE · NEW DELHI</span>
+                            <h3>Residence &amp; Villa Handover</h3>
+                            <p>Warm Ivory Deckle A5 · Addressed C5 · Brass Wax</p>
+                        </div>
+                    </article>
+
+                    <article class="archive-card doppelrand-card" data-lightbox="assets/images/dlf_envelope_back_sealed_1788793300507.jpg" data-title="Deckle Cotton Rag &amp; Pressed Botanicals" data-meta="Hand-Torn Cotton Envelope · Dried Gypsophila Pressed in Antique Gold Wax">
+                        <div class="archive-img-wrap">
+                            <img src="assets/images/dlf_envelope_back_sealed_1788793300507.jpg" alt="Deckle Cotton Envelope with Botanical Wax Seal" loading="lazy">
+                        </div>
+                        <div class="archive-card-caption">
+                            <span class="plate-tag">BOTANICAL SEALING</span>
+                            <h3>Hand-Torn Deckle Closure</h3>
+                            <p>Pressed Botanicals in Molten Brass Wax</p>
+                        </div>
+                    </article>
+
+                    <article class="archive-card doppelrand-card" data-lightbox="assets/images/bmw_elegant_essentials.jpg?v=25" data-title="Chandigarh Marque Patron Handover Suite" data-meta="Dusty-Blue Cotton Rag · Prussian Fountain Ink · Midnight Navy Wax Seal">
+                        <div class="archive-img-wrap">
+                            <img src="assets/images/bmw_elegant_essentials.jpg?v=25" alt="Chandigarh Marque Patron Dispatch" loading="lazy">
+                        </div>
+                        <div class="archive-card-caption">
+                            <span class="plate-tag">MARQUE PATRON · CHANDIGARH</span>
+                            <h3>Private Handover Suite</h3>
+                            <p>Dusty-Blue Rag · Prussian Ink · Navy Wax</p>
+                        </div>
+                    </article>
+
+                    <article class="archive-card archive-span-wide doppelrand-card" data-lightbox="assets/images/wax_seal_color_variants.jpg" data-title="House Sealing Wax Palette" data-meta="Antique Brass, Brushed Pewter &amp; Midnight Navy Impressions">
+                        <div class="archive-img-wrap">
+                            <img src="assets/images/wax_seal_color_variants.jpg" alt="House Sealing Wax Palette" loading="lazy">
+                        </div>
+                        <div class="archive-card-caption">
+                            <span class="plate-tag">HOUSE PALETTE</span>
+                            <h3>Brand-Matched Sealing Wax</h3>
+                            <p>Antique Brass · Brushed Pewter · Midnight Navy</p>
+                        </div>
+                    </article>
+
+                    <article class="archive-card doppelrand-card" data-lightbox="assets/images/wax_seal_closeup_1788779788692.jpg" data-title="The Engram ‘En’ House Seal" data-meta="Deep-Milled Solid Brass Impression on Hand-Torn Deckle Rag">
+                        <div class="archive-img-wrap">
+                            <img src="assets/images/wax_seal_closeup_1788779788692.jpg" alt="Engram En Brass Wax Seal Closeup" loading="lazy">
+                        </div>
+                        <div class="archive-card-caption">
+                            <span class="plate-tag">SIGNATURE DIE</span>
+                            <h3>The ‘En’ Monogram Seal</h3>
+                            <p>Solid Brass Impression on Torn Rag</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             SECTION 7: HOW MULTI-RECIPIENT FULFILLMENT WORKS & PRACTICAL FAQ (#fulfillment)
+             ========================================================================== -->
+        <section class="section-fulfillment" id="fulfillment">
+            <div class="container">
+                <div class="section-header-split">
+                    <div>
+                        <h2 class="editorial-title">From Your Desk to Theirs, Without Friction</h2>
+                    </div>
+                    <p class="header-split-desc">
+                        Whether you are sending one keepsake letter or 250 individualized client invitations, you do not need every address formatted upfront to reserve your run.
+                    </p>
+                </div>
+
+                <!-- 4-Stage Architectural Fulfillment Timeline -->
+                <ol class="fulfillment-timeline">
+                    <li class="ft-step">
+                        <span class="ft-roman">I</span>
+                        <h3>Place Order or Reserve at ₹0</h3>
+                        <p>Choose Instant UPI or select <em>Pay After Video Proof</em> to lock your dispatch window with zero upfront charge.</p>
+                    </li>
+                    <li class="ft-step">
+                        <span class="ft-roman">II</span>
+                        <h3>Share Recipients Your Way</h3>
+                        <p>Enter one address, drop an Excel/CSV sheet at checkout, or simply reply with your guest list on WhatsApp after ordering.</p>
+                    </li>
+                    <li class="ft-step">
+                        <span class="ft-roman">III</span>
+                        <h3>Approve Your WhatsApp Video Proof</h3>
+                        <p>Within 24 hours we film a physical pen writing Letter #1 in liquid ink on cotton rag and send it to your WhatsApp for sign-off before pouring freshly molten wax.</p>
+                    </li>
+                    <li class="ft-step">
+                        <span class="ft-roman">IV</span>
+                        <h3>Rigid-Box Insured Courier</h3>
+                        <p>24–48 hrs across Chandigarh Tricity &amp; Delhi NCR · 48–72 hrs air courier to Mumbai, Bengaluru, Hyderabad, Pune &amp; pan-India.</p>
+                    </li>
+                </ol>
+
+                <!-- 5 Practical Buyer Objections Answered -->
+                <div class="faq-ledger-grid">
+                    <div class="faq-intro-col">
+                        <h3 class="faq-side-title">Common Questions Before Commissioning</h3>
+                        <p class="faq-side-note">
+                            Need a custom paper size, NDA-covered UHNW guest list handling, or a private table-side writing demo at your office? Reach founder Devam Burhan directly on <a href="https://wa.me/919996070107?text=Hi%20Devam%2C%20I%20have%20a%20question%20about%20an%20Engram%20order." target="_blank" rel="noopener">WhatsApp (+91 99960 70107)</a>.
+                        </p>
+                    </div>
+
+                    <div class="faq-accordion-col">
+                        <details class="atelier-faq-item" open>
+                            <summary>Will the wax seal crack or melt during BlueDart / Delhivery transit?</summary>
+                            <p>Never. Traditional brittle sealing lac shatters in mail sorters, so we compound a flexible archival pine-resin and beeswax blend that absorbs impact without cracking—and every letter travels inside a rigid 25mm crush-proof outer box.</p>
+                        </details>
+                        <details class="atelier-faq-item">
+                            <summary>Can each of my 10, 25, or 250 recipients have a different name and custom line?</summary>
+                            <p>Yes—every single sheet and outer C5 envelope is written individually from scratch. You can include unique salutations, property/vehicle model names, and personalized P.S. lines in a simple 4-column spreadsheet.</p>
+                        </details>
+                        <details class="atelier-faq-item">
+                            <summary>How do you capture our founder’s real signature or brand crest?</summary>
+                            <p>Have your principal sign three times on plain white paper (or an iPad) and share a photo alongside your vector logo. We extract the exact stroke trajectory and nib pressure curve at zero setup fee on all 25+ commissions.</p>
+                        </details>
+                        <details class="atelier-faq-item">
+                            <summary>How does the ₹499 Evaluation Specimen credit work for corporate orders?</summary>
+                            <p>Order one personalized ₹499 Evaluation Specimen to inspect our cotton rag, liquid ink, and brass wax seal in person. Your receipt carries a credit code that deducts the full ₹499 automatically when you place any 25+ letter order within 60 days.</p>
+                        </details>
+                        <details class="atelier-faq-item">
+                            <summary>Do you issue commercial invoices and sign recipient-data NDAs?</summary>
+                            <p>Yes. Corporate and principal commissions receive an itemised commercial invoice, NEFT/RTGS &amp; UPI settlement options, a written recipient-data NDA on request, and permanent deletion of your client address list immediately upon delivery confirmation.</p>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+             SECTION 8: COMPLETE YOUR ORDER — LIVE RECEIPT, CSV ROSTER & INSTANT UPI QR (#inquire)
+             ========================================================================== -->
+        <section class="section-inquire" id="inquire">
+            <div class="container">
+                <div class="inquire-dossier-wrapper doppelrand-card">
+                    <div class="inquire-grid">
+
+                        <!-- Left Column: Live Itemized Order Receipt -->
+                        <div class="inquire-left-col">
+                            <h2 class="editorial-title">Complete Your Order</h2>
+                            <p class="editorial-prose">
+                                Confirm your edition and quantity below. Every dispatch includes a WhatsApp video proof of your letter being written on cotton rag before shipment.
+                            </p>
+
+                            <div class="order-receipt-card" id="order-receipt-card">
+                                <div class="receipt-header">
+                                    <span id="receipt-mode-pill">BRAND &amp; PRINCIPAL COMMISSION</span>
+                                    <span class="receipt-sla">48–72 HR DISPATCH</span>
+                                </div>
+
+                                <div class="receipt-edition-picker">
+                                    <label for="order-edition-select" class="receipt-mini-label">SELECTED EDITION</label>
+                                    <select id="order-edition-select" class="receipt-select">
+                                        <optgroup label="Brands &amp; Principals">
+                                            <option value="sample">Evaluation Specimen — ₹499 (100% Credited on 25+)</option>
+                                            <option value="pilot25" selected>The Founding 25 — ₹4,999 (25 Letters + Custom Emblem)</option>
+                                            <option value="folio1">Classic Laid Folio — ₹149/letter (50–1,000+)</option>
+                                            <option value="campaign">Cotton Rag Autograph — ₹249/letter (50+ · Signature Capture)</option>
+                                        </optgroup>
+                                        <optgroup label="Personal &amp; Milestone Gifting">
+                                            <option value="single">The Collector Single Gift — ₹499 (1 Heirloom Parcel)</option>
+                                            <option value="trio3">The Milestone Trio — ₹1,299 (3 Collector Letters)</option>
+                                            <option value="box10">The Intimate Box of 10 — ₹2,990 (₹299/letter)</option>
+                                            <option value="celebration">Celebration Suite — ₹229/letter (20+ Guests · Monogram)</option>
+                                        </optgroup>
+                                    </select>
+                                </div>
+
+                                <div class="receipt-qty-row">
+                                    <span class="receipt-mini-label">DISPATCH QUANTITY</span>
+                                    <div class="qty-stepper">
+                                        <button type="button" class="qty-btn" id="qty-minus" aria-label="Decrease quantity">−</button>
+                                        <input type="number" id="order-qty-input" value="25" min="1" max="5000" aria-label="Quantity">
+                                        <button type="button" class="qty-btn" id="qty-plus" aria-label="Increase quantity">+</button>
+                                    </div>
+                                </div>
+
+                                <div class="receipt-spec-lines">
+                                    <div class="r-line"><span>Format &amp; Paper</span><strong id="rec-stock">Horizontal A5 Ivory + C5 Envelope</strong></div>
+                                    <div class="r-line"><span>Ink &amp; Handwriting</span><strong id="rec-ink">Walnut Brown · Classic Cursive</strong></div>
+                                    <div class="r-line"><span>Envelope Wax</span><strong id="rec-wax">Antique Gold</strong></div>
+                                    <div class="r-line"><span>Insured Air Courier</span><strong>Complimentary Pan-India</strong></div>
+                                </div>
+
+                                <div class="receipt-total-row">
+                                    <div>
+                                        <span class="total-k">TOTAL PAYABLE</span>
+                                        <span class="total-rate-note" id="rec-rate-note">All-inclusive 25-letter pilot + custom emblem</span>
+                                    </div>
+                                    <span class="total-v" id="rec-grand-total">₹4,999</span>
+                                </div>
+                            </div>
+
+                            <!-- Direct Founder Accountability & Concierge -->
+                            <div class="founder-assurance-strip">
+                                <div class="fa-badge">DB</div>
+                                <div class="fa-copy">
+                                    <strong>Inspected personally at our Chandigarh Atelier</strong>
+                                    <span>Devam Burhan, Founder · <a href="tel:+919996070107">+91 99960 70107</a> · <a href="tel:+918218093557">+91 82180 93557</a> · <a href="mailto:hello@engram.in">hello@engram.in</a></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Column: Frictionless Checkout + Recipient Roster Builder + Instant UPI QR -->
+                        <div class="inquire-form-col">
+                            <form class="commission-form" id="commission-form">
+                                <div class="form-row-two">
+                                    <div class="form-field">
+                                        <label for="req-name">YOUR NAME *</label>
+                                        <input type="text" id="req-name" required placeholder="Vikramaditya Singh">
+                                    </div>
+                                    <div class="form-field" id="field-company-wrap">
+                                        <label for="req-company" id="label-company">ORGANIZATION / BRAND</label>
+                                        <input type="text" id="req-company" placeholder="DLF Luxury / Personal Commission">
+                                    </div>
+                                </div>
+
+                                <div class="form-row-two">
+                                    <div class="form-field">
+                                        <label for="req-phone">WHATSAPP NUMBER (FOR VIDEO PROOF) *</label>
+                                        <input type="tel" id="req-phone" required placeholder="+91 99960 70107">
+                                    </div>
+                                    <div class="form-field">
+                                        <label for="req-email">EMAIL FOR RECEIPT *</label>
+                                        <input type="email" id="req-email" required placeholder="vikram@company.com">
+                                    </div>
+                                </div>
+
+                                <!-- Frictionless 3-Way Recipient Handling Switcher -->
+                                <div class="form-field">
+                                    <span class="field-group-label">HOW WOULD YOU LIKE TO SHARE RECIPIENT ADDRESSES?</span>
+                                    <div class="recipient-mode-tabs" id="recipient-mode-tabs">
+                                        <button type="button" class="rec-mode-btn active" data-rec-mode="later">
+                                            Send List Later on WhatsApp
+                                        </button>
+                                        <button type="button" class="rec-mode-btn" data-rec-mode="single">
+                                            Ship to Single Address
+                                        </button>
+                                        <button type="button" class="rec-mode-btn" data-rec-mode="csv">
+                                            Upload / Paste .CSV Now
+                                        </button>
+                                    </div>
+
+                                    <!-- Mode A: Send Later (Zero Checkout Friction!) -->
+                                    <div class="rec-panel" id="rec-panel-later">
+                                        <input type="text" id="req-city-later" placeholder="Your city (e.g. Delhi NCR, Mumbai, Chandigarh) — share full recipient sheet after video proof">
+                                    </div>
+
+                                    <!-- Mode B: Single Delivery Address -->
+                                    <div class="rec-panel" id="rec-panel-single" hidden>
+                                        <textarea id="req-single-address" rows="2" placeholder="Recipient Name, Full Street Address, City &amp; PIN Code..."></textarea>
+                                    </div>
+
+                                    <!-- Mode C: Interactive CSV Upload / Paste Roster -->
+                                    <div class="rec-panel" id="rec-panel-csv" hidden>
+                                        <div class="csv-toolbar">
+                                            <label class="btn-csv-upload">
+                                                <input type="file" id="csv-file-input" accept=".csv,.txt" hidden>
+                                                <span>Choose .CSV File</span>
+                                            </label>
+                                            <button type="button" class="btn-csv-template" id="btn-download-csv-tpl">Download 4-Column Sample .CSV</button>
+                                            <span class="csv-parse-badge" id="csv-parse-status">0 rows loaded</span>
+                                        </div>
+                                        <textarea id="csv-paste-area" rows="3" placeholder="Or paste rows: Recipient Name, Salutation, Custom Note (optional), Full Address &amp; PIN"></textarea>
+                                    </div>
+                                </div>
+
+                                <div class="form-row-two">
+                                    <div class="form-field">
+                                        <label for="req-payment">SETTLEMENT METHOD</label>
+                                        <select id="req-payment">
+                                            <option value="video_proof" selected>₹0 Reserve Today · Pay Link / Invoice After Video Proof</option>
+                                            <option value="instant_upi">Pay Online Now · UPI / Card / Netbanking</option>
+                                            <option value="gst_invoice">Itemised Commercial Invoice / NEFT (25+ Runs)</option>
+                                            <option value="demo_first">In-Person Sample Inspection First (Tricity / NCR)</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-field">
+                                        <label for="req-delivery-mode">PACKAGING &amp; ROUTING</label>
+                                        <select id="req-delivery-mode">
+                                            <option value="Ship Sealed Box to Me">Deliver Sealed Suite Box to Me</option>
+                                            <option value="Direct Courier to Individual Recipients">Courier Directly to Each Recipient</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <input type="hidden" id="req-folio" value="The Founding 25 (25 Letters · ₹4,999)">
+
+                                <button type="submit" class="btn-submit-commission" id="btn-submit-commission">
+                                    <span id="submit-order-btn-text">Reserve Dispatch (₹0 Due Now · ₹4,999 on Proof)</span>
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                                </button>
+                                <p class="form-privacy-note" id="form-feedback">
+                                    No account or login required — you’ll receive your private Order Reference &amp; WhatsApp concierge thread immediately.
+                                </p>
+                            </form>
+
+                            <!-- Live Order Confirmation + Instant Scannable UPI QR Drawer -->
+                            <div class="dossier-confirmation-card" id="dossier-confirmation-card" hidden>
+                                <div class="dossier-conf-header">
+                                    <span class="dossier-conf-badge" id="dossier-ref-code">ORDER #ENG-2026</span>
+                                    <span class="dossier-conf-status" id="dossier-conf-status">RESERVED · AWAITING VIDEO PROOF</span>
+                                </div>
+                                <p class="dossier-conf-summary" id="dossier-conf-summary"></p>
+
+                                <!-- Scannable UPI QR Box (Shown automatically for Instant UPI or toggleable anytime!) -->
+                                <div class="upi-qr-payment-box" id="upi-qr-payment-box" hidden>
+                                    <img id="upi-qr-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Scan UPI QR to Pay Engram Atelier" class="upi-qr-img" width="132" height="132">
+                                    <div class="upi-qr-details">
+                                        <strong id="upi-amount-heading">Scan to Pay ₹499 via Any UPI App</strong>
+                                        <span>GPay · PhonePe · Paytm · CRED · BHIM</span>
+                                        <a href="#" id="btn-upi-deeplink" class="btn-upi-app">Open UPI App on Phone →</a>
+                                    </div>
+                                </div>
+
+                                <div class="dossier-handoff-actions">
+                                    <a href="#" id="btn-handoff-whatsapp" target="_blank" rel="noopener" class="btn-handoff-primary">Send Order to Devam on WhatsApp (99960 70107) ↗</a>
+                                    <button type="button" id="btn-toggle-upi-qr" class="btn-handoff-secondary">Show Instant UPI QR</button>
+                                    <a href="#" id="btn-handoff-email" class="btn-handoff-secondary">Email Order Copy</a>
+                                    <button type="button" id="btn-handoff-download" class="btn-handoff-ghost">Download Receipt (.TXT)</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-modal" id="lightbox-modal" aria-hidden="true" role="dialog" aria-label="Specimen Zoom View">
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close Zoom">×</button>
+        <div class="lightbox-inner">
+            <img src="assets/images/envelope_sealed.jpg" alt="Zoomed Specimen" class="lightbox-img" id="lightbox-img">
+            <div class="lightbox-caption">
+                <h3 id="lightbox-title">Specimen</h3>
+                <p id="lightbox-meta"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="assets/logos/engram_header_horizontal_gold.png?v=14" alt="ENGRAM" class="footer-logo">
+                    <p class="footer-tagline">
+                        Heirloom fountain-pen correspondence on hand-torn cotton rag, sealed in flexible archival wax.
+                    </p>
+                </div>
+                <div class="footer-links footer-links-col">
+                    <h4>STOREFRONT</h4>
+                    <a href="#editions">Brands &amp; Personal Editions</a>
+                    <a href="#simulator">Personalize Live</a>
+                    <a href="#anatomy">Wet Ink vs. Print Proof</a>
+                    <a href="#craft">Engram Scribe T1</a>
+                    <a href="#inquire">Complete Order</a>
+                </div>
+                <div class="footer-links footer-links-col">
+                    <h4>POLICIES &amp; LEGAL</h4>
+                    <a href="policies.html#terms">Terms &amp; Conditions</a>
+                    <a href="policies.html#privacy">Privacy &amp; Data NDA</a>
+                    <a href="policies.html#refunds">Refunds &amp; Cancellation</a>
+                    <a href="policies.html#shipping">Shipping &amp; Delivery</a>
+                    <a href="policies.html#contact">Contact &amp; Grievance</a>
+                </div>
+                <div class="footer-colophon">
+                    <h4>CHANDIGARH ATELIER DESK</h4>
+                    <p><a href="mailto:hello@engram.in?cc=devamburhan@gmail.com" class="footer-contact-link">hello@engram.in</a></p>
+                    <p><a href="tel:+919996070107" class="footer-contact-link">+91 99960 70107</a> · <a href="tel:+918218093557" class="footer-contact-link">+91 82180 93557</a></p>
+                    <p class="mono-small">24–48 HR TRICITY &amp; NCR · 48–72 HR PAN-INDIA AIR COURIER</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 ENGRAM ATELIER · OPERATED BY DEVAM BURHAN</span>
+                <span><a href="policies.html#terms" class="footer-contact-link">Terms</a> · <a href="policies.html#privacy" class="footer-contact-link">Privacy</a> · <a href="policies.html#refunds" class="footer-contact-link">Refunds</a> · <a href="policies.html#shipping" class="footer-contact-link">Shipping</a></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/gsap.min.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <script src="js/qrcode_upi.js?v=25"></script>
+    <script src="js/argon_scribe.js?v=25"></script>
+    <script src="js/main.js?v=25"></script>
+</body>
+</html>
